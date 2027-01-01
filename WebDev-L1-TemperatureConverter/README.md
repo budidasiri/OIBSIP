@@ -1,4 +1,8 @@
-Temperature Converter
+Internship
+Oasis Infobyte – Web Development and Designing Internship
+
+Task
+Level 1 – Task 3: Temperature Converter
 
 Project Description
 
@@ -59,7 +63,3 @@ Learning Outcomes
 Developed by
 
 Budida Siri
-
-Internship
-
-Oasis Infobyte – Web Development Internship
