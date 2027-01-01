@@ -1,4 +1,8 @@
-Personal Portfolio Website
+Internship
+Oasis Infobyte – Web Development and Designing Internship
+
+Task
+Level 1 – Task 2: Personal Portfolio 
 
 Project Overview
 
@@ -21,10 +25,3 @@ Features
 Developed By
 
 Budida Siri
-B.Tech – Electronics and Communication Engineering
-2027 Batch
-
-Internship
-
-Oasis Infobyte – Web Development and Designing Internship
-Level 1 – Project 2: Personal Portfolio Website
